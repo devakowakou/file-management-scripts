@@ -16,16 +16,17 @@ Ce projet contient une collection de scripts Bash conçus pour automatiser les t
 - **`duplicate_finder.sh`** - Identifie et gère les fichiers en double
 - **`old_file_compressor.sh`** - Compresse les anciens fichiers pour économiser de l'espace
 
-### Exemples d'Utilisation
+### Scripts d'Automatisation Cron (Nouveau ! 🚀)
 
-- **`weekly_cleanup.sh`** - Script d'exemple pour un nettoyage hebdomadaire automatisé
-- **`cron_setup.txt`** - Guide de configuration pour l'automatisation via cron
+- **`cron_manager.sh`** - Gestionnaire avancé des tâches cron avec installation, surveillance et sauvegarde automatique
+- **`cron_setup.sh`** - Interface interactive pour configurer facilement les tâches cron
+- **`cron_demo.sh`** - Script de démonstration pour apprendre à utiliser l'automatisation cron
+- **`cron_setup.txt`** - Guide traditionnel de configuration cron pour référence
 
 ## 📦 Installation
 
 ### Prérequis
 
-- Bash 4.0 ou supérieur
 - Système Linux/Unix avec les outils standard (find, awk, grep, etc.)
 - Droits d'administration pour certaines opérations
 
@@ -78,22 +79,52 @@ Consultez l'aide de chaque script pour les options détaillées :
 ./scripts/old_file_compressor.sh --help
 ```
 
-## 📋 Automatisation avec Cron
+## 📋 Automatisation avec Cron (Amélioré !)
 
-Pour automatiser l'exécution des scripts, vous pouvez utiliser cron :
+Le projet inclut maintenant un **système d'automatisation cron complet** qui simplifie grandement la configuration et la gestion des tâches planifiées.
+
+### 🚀 Installation Automatique (Recommandée)
 
 ```bash
-# Éditer la crontab
-crontab -e
+# Rendre les scripts exécutables
+chmod +x scripts/cron_manager.sh examples/cron_setup.sh
 
-# Ajouter une ligne pour un nettoyage quotidien à 2h du matin
-0 2 * * * /chemin/vers/file-management-scripts/scripts/temp_cleaner.sh
+# Installation complète avec l'assistant interactif
+sudo ./examples/cron_setup.sh
 
-# Ajouter un nettoyage hebdomadaire le dimanche à 3h du matin
-0 3 * * 0 /chemin/vers/file-management-scripts/examples/weekly_cleanup.sh
+# Ou installation directe pour utilisateurs avancés
+sudo ./scripts/cron_manager.sh install
 ```
 
-Voir `examples/cron_setup.txt` pour plus d'exemples.
+### 📅 Tâches Cron Intelligentes Installées
+
+Le système installe automatiquement des tâches cron optimisées :
+
+- **Nettoyage quotidien** (2h) - Fichiers temporaires et cache
+- **Organisation hebdomadaire** (dimanche 3h) - Téléchargements et documents
+- **Recherche mensuelle de doublons** (1er du mois 4h) - Détection des fichiers dupliqués
+- **Compression trimestrielle** (5h) - Anciens fichiers (>90 jours)
+- **Rapport mensuel** (8h) - Statistiques et monitoring
+
+### 🎛️ Gestion Avancée
+
+```bash
+# Vérifier l'état des tâches cron
+sudo ./scripts/cron_manager.sh status
+
+# Voir les logs d'exécution
+sudo ./scripts/cron_manager.sh logs
+
+# Tester la configuration
+sudo ./scripts/cron_manager.sh test
+
+# Créer une sauvegarde
+sudo ./scripts/cron_manager.sh backup
+```
+
+### 📚 Documentation Cron
+
+- [Guide complet d'automatisation cron](docs/cron_automation.md) - Tout savoir sur les nouvelles fonctionnalités
 
 ## 🔧 Configuration
 
@@ -126,6 +157,7 @@ source ~/.file-management.conf
 - [Installation détaillée](docs/installation.md)
 - [Guide d'utilisation](docs/usage.md)
 - [Résolution des problèmes](docs/troubleshooting.md)
+- [Automatisation cron complète](docs/cron_automation.md) - Nouveau !
 
 ## 🤝 Contribution
 
