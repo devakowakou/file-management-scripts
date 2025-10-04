@@ -1,0 +1,249 @@
+# Logs générés par les scripts
+*.log
+*.log.*
+/var/log/file-management-scripts/
+/tmp/file-management-scripts-*.log
+/logs/
+/test-logs/
+
+# Fichiers temporaires créés par les scripts
+*.tmp
+*.temp
+*.bak
+*.backup
+/tmp/
+*.swp
+*.swo
+*~
+
+# Répertoires de test générés automatiquement
+/test-*/
+/tmp/test-*
+/test_*
+/tmp/test_*
+
+# Fichiers de configuration utilisateur
+.config/
+*.conf
+config.local
+.settings/
+.vscode/settings.json
+
+# Fichiers système et caches
+.cache/
+*.cache
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Fichiers générés par les tests
+test_results/
+coverage/
+*.out
+*.prof
+*.profraw
+
+# Artefacts de déploiement et build
+dist/
+build/
+*.deb
+*.rpm
+*.tar.gz
+*.zip
+
+# Fichiers de sauvegarde automatique
+*.orig
+*.rej
+*.bak
+*~
+
+# Secrets et fichiers sensibles
+*.key
+*.pem
+*.p12
+*.pfx
+*.asc
+.secrets/
+.env
+.env.local
+.env.*.local
+secrets.json
+
+# Fichiers spécifiques aux IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.komodo*
+.komodotools
+
+# Fichiers générés par les systèmes de build
+Makefile.local
+cmake-build-*/
+target/
+*.o
+*.so
+*.a
+*.lib
+*.dll
+*.exe
+
+# Fichiers de documentation générés
+*.pdf
+*.html
+*.md.html
+docs/_build/
+docs/build/
+
+# Fichiers de données de test volumineux
+test-data/
+large-files/
+*.dat
+*.bin
+
+# Répertoires de fichiers organisés par les scripts
+Organized/
+Organisés/
+Images/
+Videos/
+Documents/
+Archives/
+Musique/
+Pictures/
+Téléchargements/
+Downloads/
+
+# Fichiers compressés générés
+*.gz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zip
+
+# Fichiers de rapport générés
+*.report
+*.summary
+*.csv
+rapport_*.txt
+
+# Fichiers de diagnostic
+diagnostic_report.txt
+debug.log
+*.debug
+
+# Variables d'environnement utilisateur
+.envrc
+.direnv/
+
+# Fichiers de lock et de synchronisation
+*.lock
+*.lockfile
+.lock
+
+# Fichiers de base de données locales
+*.db
+*.sqlite
+*.sqlite3
+
+# Fichiers générés par les outils de développement
+*.min.js
+*.min.css
+*.map
+
+# Fichiers de sauvegarde système
+*.backup
+backup-*.tar.gz
+
+# Fichiers de configuration réseau
+*.network
+*.netdev
+*.link
+
+# Fichiers de métadonnées système
+*.meta
+*.meta.json
+
+# Fichiers générés par les gestionnaires de paquets
+*.deb
+*.rpm
+*.pkg.tar.xz
+*.txz
+
+# Fichiers de cache des gestionnaires de paquets
+/var/cache/apt/
+/var/cache/yum/
+/var/cache/pacman/
+
+# Fichiers de log système
+/var/log/*.log
+/var/log/*/*.log
+syslog
+messages
+auth.log
+kern.log
+
+# Fichiers de log d'application
+*.log
+logs/
+log/
+
+# Fichiers de test automatisés
+test_output/
+test-results/
+junit.xml
+*.xml
+
+# Fichiers générés par les benchmarks
+benchmark/
+benchmarks/
+*.bench
+
+# Fichiers de profiling
+*.prof
+*.profraw
+perf.data
+
+# Fichiers de couverture de code
+coverage/
+*.gcda
+*.gcno
+*.gcov
+lcov.info
+
+# Fichiers de débogage
+*.debug
+debug/
+*.core
+
+# Fichiers générés par les éditeurs de texte
+*.sublime-project
+*.sublime-workspace
+Session.vim
+.netrwhist
+*~
+
+# Fichiers de sauvegarde automatique
+*.orig
+*.bak
+*.backup
+*.tmp
+*.temp
+
+# Fichiers système cachés
+.*
+
+# Exception : garder .gitignore et .github
+!.gitignore
+!.github/
+
+# Fichiers de licence et documentation (à garder)
+!LICENSE
+!README.md
+!CHANGELOG.md
+
+# Fichiers de configuration de projet (à garder)
+!*.yml
+!*.yaml
+!.editorconfig
+!.prettierrc
